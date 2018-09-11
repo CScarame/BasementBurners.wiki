@@ -1,3 +1,5 @@
+Back to [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
+
 # Dwarves
 The Goddess Draf shaped the clay into Dwarves and gave them the magic of the earth.  Dwarves are often heavyset and tough.  Dwarves outnumber all of the other sentient beings of the world.  They often employ massive amounts of patience, and like to think hard before they make decisions.  As a result, they are known as slow, if not skilled, decision makers.
 
