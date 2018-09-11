@@ -52,7 +52,8 @@ THe calendar year number was decided by the sand-mar kindom that created the cal
 |Wk 8|71|72|73|74|75|76|77|78|79|80|
 |Wk 9|81|82|83|84|85|86|87|88|89|90|
 
-### Celebration Day
+|Celebration Day|
+|---|
 
 ### Earth
 | |  1st |  2nd |  3rd |  4th |  5th |  6th |  7th |  8th |  9th | 10th |
