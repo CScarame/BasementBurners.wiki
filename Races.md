@@ -56,6 +56,13 @@ The most prevalent sub-race of humans, sand-mar make their homes in the deserts.
 - Eye for Coin: Advantage on insight, persuasion, deception etc. when buying or selling goods.  You have an idea of what are good and bad prices for most common goods.
 - On death, body fills with sand
 
+### Wing-mar
+Not much is known about these creatures.  They speak common, but are covered in feathers and have great wings in place of their arms.  These creatures have never been seen before.
+
+- +1 CHA, +1 CON, -1 DEX
+- Winged Flight: As an action, you may start flying, or continue flying.  You can use your feet(talons) to hold any objects that were in your hands(within reason) and can move double your movement speed in any direction.  You may alight as a free action.  If at the start of your turn you are still flying, you must immediately use your action at the start of your turn to continue flying, otherwise, you immediately fall 60 ft and lose all of your movement speed.  If you hit the ground you take fall damage and fall prone.  
+- On death, body fills with down feathers
+
 # Dwarves
 The Goddess Draf shaped the clay into Dwarves and gave them the magic of the earth.  Dwarves are often heavyset and tough.  Dwarves outnumber all of the other sentient beings of the world.  They often employ massive amounts of patience, and like to think hard before they make decisions.  As a result, they are known as slow, if not skilled, decision makers.
 
@@ -107,6 +114,7 @@ Plain-or are said to speak the language of animals.  They have innate animal hus
 
 ## Frost-or
 The greatest of hunters, Frost-or stalk and kill beast titans in the Great North.  This endeavor typically requires a full tribe's participation, so tribal communities are typically very close knit.  
+
 - +1 WIS
 - Nomadic Roots: Gain +5 base movement speed.  You can move stealthily at normal speed in outdoor terrain
 - On death, the body hardens and blackens, and burns for a very long time if burnt.
