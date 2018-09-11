@@ -1,4 +1,4 @@
-[Races](https://github.com/CScarame/BasementBurners/wiki/Races)
+Back to [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
 # Elves
 Elves are the creation of the Goddess El, who poured life into them.  They can call on the power of water for their magic.  Elves are natural linguists.  They seem to make noises whenever they want, and are known for babbling in strange tongues. 
 
