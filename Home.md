@@ -10,13 +10,9 @@ This is the Basement Burners Library.  Anything you need to know about the Burne
 
 Post all of your Character Sheets in this folder.  We can keep them updated and rollback to see the old versions of them.  (WOW version control is so cool!!!)
 
-### Intel
+### Dossier
 
-Post any information about possible jobs/quests/missions etc here, and I will too
-
-### Lore
-
-Post any interesting theories or information about the world here.
+This is a collection of all the knowledge you have learned during the campaign.  Feel like reading up on past adventures?  Check this out! (I'm currently turning this into a wiki)
 
 ### Resources
 
