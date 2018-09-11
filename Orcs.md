@@ -1,3 +1,5 @@
+Back to [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
+
 # Orcs
 The Goddess Or kindled the life of the Orcs, and gave them the power of fire.  Orcs can be wild and spontaneous, but they also forge strong tribal bonds that they will not betray.  Orcs are naturally nomadic, and do not like to set down roots.
 
