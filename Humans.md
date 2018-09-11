@@ -1,3 +1,5 @@
+Back to [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
+
 # Humans
 The Goddess Mar breathed life into the Humans of the world, and so their magic calls on the winds themselves.  All humans enjoy having a defined place in the world.  As a result, humans are prone to bueracracy, and prefer to define social class and nobility to distinguish themselves.  Though they struggle with different tongues, humans, for better or worse, write prolifically.
 
