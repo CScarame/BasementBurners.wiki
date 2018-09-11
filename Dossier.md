@@ -10,6 +10,6 @@ A list of NPCs that the characters have encountered.
 
 The places that the players have visited, or are interested in visiting
 
-## Races
+## [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
 
 Information on all of the known races
