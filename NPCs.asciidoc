@@ -1,7 +1,7 @@
 ## Gabbro Family
 Tellius Gabbro is the current Lord Mayor of the city of Orinthal.  The Lord Mayor is tasked with keeping peace within and nearby Orinthal.  He taxes the different trades for his income, based on agreements with the individual merchant families.  He is beginning to get older, and the stress of the job is getting to him, especially with the recent events.
 
-[Tellius Gabbro](https://github.com/CScarame/BasementBurners/wiki/Tellius-Gabbro) - Low-draf - Lord Mayor of Orinthal
+[TelliusGabbro](https://github.com/CScarame/BasementBurners/wiki/Tellius-Gabbro) - Low-draf - Lord Mayor of Orinthal
 [Ellia Gabbro](https://github.com/CScarame/BasementBurners/wiki/Ellia-Gabbro) - Wind-mar - Recently deceased daughter of Tellius Gabbro
 [Ethan Oakleaf](https://github.com/CScarame/BasementBurners/wiki/Ethan-Oakleaf) - Wood-el - Tellius Gabbro's right hand man
 
