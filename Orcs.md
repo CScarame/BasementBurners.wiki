@@ -30,5 +30,6 @@ Known for their mysticism and honor, the proud Light-or find their homes on the 
 
 - +2 CHA, -1 STR
 - Creature of Light:  Resistance to radiant damage.  You have access to the *Light* and *Sacred Flame* cantrips.
+- On death, the body beams with extremely bright light that slowly fades.
 
 [Back to Races](https://github.com/CScarame/BasementBurners/wiki/Races)
