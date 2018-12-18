@@ -1,6 +1,3 @@
-Back to [Races](https://github.com/CScarame/BasementBurners/wiki/Races)
-
-# Orcs
 The Goddess Or kindled the life of the Orcs, and gave them the power of fire.  Orcs can be wild and spontaneous, but they also forge strong tribal bonds that they will not betray.  Orcs are naturally nomadic, and do not like to set down roots.
 
 - +1 STR
@@ -28,3 +25,10 @@ The greatest of hunters, Frost-or stalk and kill beast titans in the Great North
 - Nomadic Roots: Gain +5 base movement speed.  You can move stealthily at normal speed in outdoor terrain
 - On death, the body hardens and blackens, and burns for a very long time if burnt.
 
+## Light-or
+Known for their mysticism and honor, the proud Light-or find their homes on the Eastern Stone Steppes.  Their tribes typically stay in one place, but encourage their members to roam the world.
+
+- +2 CHA, -1 STR
+- Creature of Light:  Resistance to radiant damage.  You have access to the *Light* and *Sacred Flame* cantrips.
+
+[Back to Races](https://github.com/CScarame/BasementBurners/wiki/Races)
