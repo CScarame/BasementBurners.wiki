@@ -29,7 +29,7 @@ The greatest of hunters, Frost-or stalk and kill beast titans in the Great North
 Known for their mysticism and honor, the proud Light-or find their homes on the Eastern Stone Steppes.  Their tribes typically stay in one place, but encourage their members to roam the world.
 
 - +2 CHA, -1 STR
-- Creature of Light:  Resistance to radiant damage.  You have access to the *Light* and *Sacred Flame* cantrips.
+- Creature of Light:  Resistance to radiant damage.  You have access to the *Light* and *Sacred Flame* cantrips. Use (8 + proficiency + CHA) for your spell save DC.
 - On death, the body beams with extremely bright light that slowly fades.
 
 [Back to Races](https://github.com/CScarame/BasementBurners/wiki/Races)
